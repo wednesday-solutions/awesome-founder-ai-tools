@@ -300,6 +300,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Grok Build](https://grok.com/product/build) (formerly Cursor) | Coding agents that write code and open pull requests | Free tier; Plus $8 a month; Premium $30 | Founders who can code |
 | [Claude Code](https://claude.com/) | Agent that works in your codebase from the terminal | With Claude Pro, $20 a month | Founders who can code and want depth |
 | [v0](https://v0.app/) | Builds web front ends and deploys to Vercel | Free (7 messages a day); Plus $30 a user a month | Quick, clean web front ends |
+| [Greta](https://www.greta.sh/pricing) | Builds full-stack web apps with a database from a chat and deploys them, with a code editor and custom domains | Free (5 credits a day); Starter $20 a month; Pro $50 a month | Founders who can't code and want app, database and hosting together |
 
 Built it? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) tests who'll buy it, what to say and what to charge on 100+ simulated buyers. First test free.
 
