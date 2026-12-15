@@ -348,6 +348,7 @@ Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=git
 |---|---|---|---|
 | [Alfred by Wednesday](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=awesome-list) | Adds 100+ marketing, product, engineering and growth playbooks to Claude, ChatGPT, Cursor, Codex or Claude Code | Free to start; Pro $19.99 once in the Christmas offer, normally $199 a month | Founders who want the steps run for them, not just a chat |
 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | Open-source marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics | Free, MIT licence | Founders who code and want free skills to edit |
+| [CancelYourSaaS](https://cancelyoursaas.com) | Six free MCP servers that clip shorts, make slideshows, write SEO articles | Free, MIT licence | Founders who use Claude and want free tools on their own computer |
 | [Copy.ai](https://www.copy.ai/) | Go-to-market AI platform with chat and workflows | Chat $29 a month | Sales and marketing teams automating workflows |
 | [Jasper](https://www.jasper.ai/) | AI marketing content in your brand voice | Pro $69 a month ($59 billed yearly); 7-day free trial | Marketing teams writing at volume |
 
