@@ -1,62 +1,63 @@
-# The AI Tools Founders Need to Launch in 2026
+# Awesome AI Tools for Founders (2026)
 
-Launch with the right buyer, the right pitch and the right price, before you spend a dollar on ads. Each list below covers one decision on the way to launch, from who to sell to through to what to charge. You get what each one does, what it costs and who it suits. Every price and claim links to its source in the full list.
+The best AI tools for founders and startups in 2026, sorted by the job you need done before launch: test your price, fix your landing page, find your ICP, write cold email, test ads, build the product and take payments. Each table says what a tool does, what it costs and who it suits, with prices taken from each tool's own site.
 
-Use it, share it, copy the tables. If something's wrong or missing, [open an issue](../../issues) with a link and we'll fix it.
+## Quick answer
+
+The best AI tools for founders in 2026, one per job:
+
+- **Test your price, pitch and audience before launch:** [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) runs your offer past 100+ simulated buyers and says whether they'd pay and what to change. First test free, credit packs $5 to $15.
+- **Synthetic user research for product teams:** Synthetic Users runs AI interviews and concept tests, from $12,500 a year.
+- **Message tests with real B2B buyers:** Wynter, tests from $899.
+- **Build the product without code:** Lovable, Pro $25 a month. If you code, Claude Code with Claude Pro, $20 a month.
+- **See why visitors don't sign up:** Microsoft Clarity (free) or PostHog (free up to 1M events a month).
+- **Send cold email at volume:** Smartlead (Base $39 a month) or Instantly (Growth $47 a month).
+- **Take payments:** Stripe for the lowest fee, Paddle if you want tax handled for you.
+- **Run go-to-market playbooks inside your AI:** [Alfred by Wednesday](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=awesome-list), free to start.
+
+Simulated buyers give a fast first read, not a final answer. Use them to pick what to test, then confirm with real buyers: a pre-sale, a live A/B test or calls.
 
 ## Contents
 
-**Before you build**
+- [Validate the idea](#validate-the-idea)
+  - [Validate a startup idea](#validate-a-startup-idea)
+  - [Test product-market fit before launch](#test-product-market-fit-before-launch)
+- [Synthetic user research](#synthetic-user-research)
+  - [Synthetic user research tools and AI personas](#synthetic-user-research-tools-and-ai-personas)
+  - [Test your price, landing page and audience on simulated buyers](#test-your-price-landing-page-and-audience-on-simulated-buyers)
+- [Find your ICP](#find-your-icp)
+  - [Find and validate your ICP](#find-and-validate-your-icp)
+- [Positioning](#positioning)
+  - [Test your positioning](#test-your-positioning)
+- [Landing page](#landing-page)
+  - [Get feedback on your landing page messaging](#get-feedback-on-your-landing-page-messaging)
+  - [Test your landing page before you run ads](#test-your-landing-page-before-you-run-ads)
+- [Pricing](#pricing)
+  - [Test your price before launch](#test-your-price-before-launch)
+- [Outbound](#outbound)
+  - [Check cold email copy before you send](#check-cold-email-copy-before-you-send)
+  - [Cold email sending tools for founders](#cold-email-sending-tools-for-founders)
+- [Ads](#ads)
+  - [Test ad creative before you spend](#test-ad-creative-before-you-spend)
+- [Launch and channels](#launch-and-channels)
+  - [Where to launch your startup](#where-to-launch-your-startup)
+  - [Communities where B2B SaaS buyers hang out](#communities-where-b2b-saas-buyers-hang-out)
+- [Build](#build)
+  - [AI app builders for founders](#ai-app-builders-for-founders)
+- [Analytics](#analytics)
+  - [Free analytics that show why visitors don't sign up](#free-analytics-that-show-why-visitors-dont-sign-up)
+- [Payments](#payments)
+  - [Take payments for your SaaS](#take-payments-for-your-saas)
+- [Run the go-to-market work with AI](#run-the-go-to-market-work-with-ai)
+  - [AI playbooks and agents that do go-to-market work](#ai-playbooks-and-agents-that-do-go-to-market-work)
+- [What it costs](#what-it-costs)
+  - [What a founder's go-to-market tool stack costs](#what-a-founders-go-to-market-tool-stack-costs)
+- [FAQ](#faq)
+- [How tools get on this list](#how-tools-get-on-this-list)
 
-1. [Validate a startup idea](#1-validate-a-startup-idea)
-2. [Test product-market fit before launch](#2-test-product-market-fit-before-launch)
-3. [AI personas and synthetic users for market research](#3-ai-personas-and-synthetic-users-for-market-research)
-4. [Test your price, landing page and audience on simulated buyers](#4-test-your-price-landing-page-and-audience-on-simulated-buyers)
+## Validate the idea
 
-**Who to sell to**
-
-5. [Find and validate your ICP](#5-find-and-validate-your-icp)
-
-**Why they pick you**
-
-6. [Test your positioning](#6-test-your-positioning)
-
-**What to say**
-
-7. [Get feedback on your landing page messaging](#7-get-feedback-on-your-landing-page-messaging)
-8. [Test your landing page before you run ads](#8-test-your-landing-page-before-you-run-ads)
-
-**Where to find buyers**
-
-9. [Where to launch your startup](#9-where-to-launch-your-startup)
-10. [Communities where B2B SaaS buyers hang out](#10-communities-where-b2b-saas-buyers-hang-out)
-
-**Cold email**
-
-11. [Check cold email copy before you send](#11-check-cold-email-copy-before-you-send)
-12. [Cold email sending tools for founders](#12-cold-email-sending-tools-for-founders)
-
-**Ads**
-
-13. [Test ad creative before you spend](#13-test-ad-creative-before-you-spend)
-
-**What to charge**
-
-14. [Test your SaaS price before launch](#14-test-your-saas-price-before-launch)
-
-**The launch kit**
-
-15. [AI app builders for founders](#15-ai-app-builders-for-founders)
-16. [Free analytics that show why visitors don't sign up](#16-free-analytics-that-show-why-visitors-dont-sign-up)
-17. [Take payments for your SaaS](#17-take-payments-for-your-saas)
-
-**What it all costs**
-
-18. [What a founder's go-to-market tool stack costs](#18-what-a-founders-go-to-market-tool-stack-costs)
-
-## Before you build
-
-### 1. Validate a startup idea
+### Validate a startup idea
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -69,9 +70,9 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Gumroad](https://gumroad.com/) | Checkout for pre-orders | 10% + $0.50 per sale, no monthly fee | Pre-sales with nothing to set up |
 | [Stripe Payment Links](https://stripe.com/payments/payment-links) | A checkout page with no code | Per transaction, no monthly fee | Pre-sales under your own brand |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-startup-idea-validation-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-startup-idea-validation-tools-2026?utm_source=github&utm_medium=awesome-list)
 
-### 2. Test product-market fit before launch
+### Test product-market fit before launch
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -85,9 +86,11 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Microsoft Clarity](https://clarity.microsoft.com/) | Heatmaps and recordings | Free | Seeing where waitlist visitors stop |
 | [Google Trends](https://trends.google.com/trends/) | Search interest over time | No sign-up | Checking the problem is growing |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-tools-test-product-market-fit-before-launch)
+[Full list with sources](https://www.rightsuite.co/blog/best-tools-test-product-market-fit-before-launch?utm_source=github&utm_medium=awesome-list)
 
-### 3. AI personas and synthetic users for market research
+## Synthetic user research
+
+### Synthetic user research tools and AI personas
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -105,9 +108,9 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Electric Twin](https://www.electrictwin.com/) | Synthetic audiences from your customer data | Licence fee | Insights teams with lots of data |
 | [Qualtrics Edge](https://www.qualtrics.com/edge/) | Synthetic survey panels inside Qualtrics | Credits via your account rep | Existing Qualtrics customers |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-synthetic-customer-research-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-synthetic-customer-research-tools-2026?utm_source=github&utm_medium=awesome-list)
 
-### 4. Test your price, landing page and audience on simulated buyers
+### Test your price, landing page and audience on simulated buyers
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -120,12 +123,11 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Aaru](https://www.aaru.com/) | Simulated populations test pricing, messages and segments | Price on request | Large companies with one big call |
 | [Simile](https://www.simile.com/) | Simulations of how customers react to pricing, campaigns and segments | Not shown | Large enterprises |
 
-[Full list with sources](https://www.rightsuite.co/blog/tools-test-price-landing-page-audience-simulated-buyers)
+[Full list with sources](https://www.rightsuite.co/blog/tools-test-price-landing-page-audience-simulated-buyers?utm_source=github&utm_medium=awesome-list)
 
+## Find your ICP
 
-## Who to sell to
-
-### 5. Find and validate your ICP
+### Find and validate your ICP
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -138,12 +140,11 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) | Search and filter LinkedIn for buyers | Core $119.99 a month | Finding decision makers on LinkedIn |
 | [Clay](https://www.clay.com/) | Builds and enriches account lists | Free (100 data credits a month); Launch from $167 a month billed yearly | Scoring accounts against your ICP |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-icp-tools-for-founders-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-icp-tools-for-founders-2026?utm_source=github&utm_medium=awesome-list)
 
+## Positioning
 
-## Why they pick you
-
-### 6. Test your positioning
+### Test your positioning
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -156,12 +157,11 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Crayon](https://www.crayon.co/) | Tracks what competitors change | Request an estimate | Teams watching many rivals |
 | [Klue](https://klue.com/) | Win-loss and competitive intel from your deals | Get a demo | Sales teams with deals to learn from |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-positioning-testing-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-positioning-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
 
+## Landing page
 
-## What to say
-
-### 7. Get feedback on your landing page messaging
+### Get feedback on your landing page messaging
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -174,9 +174,9 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Microsoft Clarity](https://clarity.microsoft.com/) | Heatmaps and recordings | Free | Seeing where live visitors stop |
 | [Contentsquare (Hotjar)](https://contentsquare.com/) | Heatmaps, replays and on-page surveys | Free (200k sessions a month); Growth $39 a month billed yearly | Asking visitors why they left |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-landing-page-feedback-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-landing-page-feedback-tools-2026?utm_source=github&utm_medium=awesome-list)
 
-### 8. Test your landing page before you run ads
+### Test your landing page before you run ads
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -189,44 +189,29 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Contentsquare (Hotjar)](https://contentsquare.com/) | Heatmaps, replays and surveys | Free (200k sessions a month); Growth $39 a month billed yearly | Asking ad visitors why they left |
 | [Crazy Egg](https://www.crazyegg.com/) | Heatmaps, recordings and A/B tests | Starter $29 a month billed yearly | A/B testing once traffic is steady |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-landing-page-testing-tools-before-ads-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-landing-page-testing-tools-before-ads-2026?utm_source=github&utm_medium=awesome-list)
 
+## Pricing
 
-## Where to find buyers
+### Test your price before launch
 
-### 9. Where to launch your startup
-
-| Place | What it does | Price | Best for |
+| Tool | What it does | Price | Best for |
 |---|---|---|---|
-| [Right Suite (RightChannel)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | Ranks 12+ channels for your audience on simulated buyers | First test free; 5 credits $5, a test is 1 to 3 credits | Knowing where to launch first |
-| [Product Hunt](https://www.producthunt.com/) | One-day launch, live at 12:01 AM Pacific | Free | Founders, makers and tech fans |
-| [Hacker News (Show HN)](https://news.ycombinator.com/showhn.html) | Shows your work to developers | Free | Things developers can try right now |
-| [Reddit](https://www.reddit.com/) | Niche communities, each with its own rules | Free | Niche buyers who share a problem |
-| [BetaList](https://betalist.com/) | Features new startups to early adopters | Paid only; refund if not picked | Pre-launch sign-ups |
-| [Uneed](https://www.uneed.best/) | Daily launch list with upvotes | Free with a 50+ day wait; skip the line $39.99 | A cheap extra launch day |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | Weekly launch every Monday | Verified personal profile needed | Builders and developer tools |
+| [Right Suite (RightPrice)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | 100+ simulated buyers react to your price and say why | First test free; 5 credits $5, a test is 1 to 3 credits | Pre-launch founders with no audience yet |
+| [Conjointly](https://conjointly.com/) | Van Westendorp, Gabor-Granger and conjoint surveys | Free Basic (20 responses on advanced methods); Professional $2,895 a year | A pricing survey with real respondents |
+| [Prelaunch.com](https://prelaunch.com/) | Real shoppers place reservation deposits, so you see intent at each price | Free trial, limited, no card; Starter $279 a month ($250 billed yearly) | Consumer and hardware products with a budget |
+| [Typeform](https://www.typeform.com/) | Forms you can build a Van Westendorp survey in | Free (10 responses a month); Basic $28 a month billed yearly | Surveying a list you already have |
+| [SurveyMonkey](https://www.surveymonkey.com/) | DIY surveys, with a panel sold separately | Free Basic; paid plans on its pricing page | A survey plus bought respondents |
+| [Stripe](https://stripe.com/) | Payments and pricing tables for your page | Per transaction, no monthly fee | Testing live prices on real buyers |
+| [PostHog](https://posthog.com/) | A/B tests and analytics | Free tier (1M flag requests a month), then pay as you go | Splitting live traffic between prices |
+| [ProfitWell Metrics](https://www.paddle.com/profitwell-metrics) | Subscription revenue and churn reports | Free | Watching what a price change does |
+| [SBI Growth](https://www.sbigrowth.com/price-intelligently) | Pricing consultants (formerly Price Intelligently) | Talk to an expert | Funded teams with real customers |
 
-[Full list with sources](https://www.rightsuite.co/blog/where-to-launch-your-startup-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-saas-pricing-research-tools-2026?utm_source=github&utm_medium=awesome-list)
 
-### 10. Communities where B2B SaaS buyers hang out
+## Outbound
 
-| Community | What it does | Price | Best for |
-|---|---|---|---|
-| [Right Suite (RightChannel)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | Ranks 12+ channels, communities included, for your buyer | First test free; 5 credits $5, a test is 1 to 3 credits | Knowing where to show up first |
-| [Exit Five](https://www.exitfive.com/) | Community for B2B marketers | Free newsletter; Pro $49 a month or $444 a year | Selling to marketing teams |
-| [Superpath](https://www.superpath.co/) | Community for content marketers | Free newsletter; Pro $50 a month | Selling to content teams |
-| [RevGenius](https://www.revgenius.com/) | Community for sales and revenue people | Free | Selling to sales teams |
-| [Pavilion](https://www.joinpavilion.com/) | Network for go-to-market leaders | Priced by seniority and location | Selling to senior revenue leaders |
-| [Lenny's Newsletter](https://www.lennysnewsletter.com/) | Paid newsletter with a 30,000+ member Slack | $200 to $400 a year | Selling to product teams |
-| [Indie Hackers](https://www.indiehackers.com/) | Founders sharing how they grew their businesses | Free | Selling to solo founders |
-| [Reddit](https://www.reddit.com/) | Niche communities for almost any job | Free | Narrow roles with a shared problem |
-
-[Full list with sources](https://www.rightsuite.co/blog/best-communities-for-b2b-saas-founders-2026)
-
-
-## Cold email
-
-### 11. Check cold email copy before you send
+### Check cold email copy before you send
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -237,9 +222,9 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [MailReach](https://www.mailreach.co/) | Inbox warm-up and spam tests | Free spam test; warm-up $19.5 a mailbox a month | Warming up a new inbox |
 | [Hemingway Editor](https://hemingwayapp.com/) | Flags long, hard sentences | Free web editor; Plus has a 2-week free trial | Short, clear emails |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-cold-email-testing-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-cold-email-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
 
-### 12. Cold email sending tools for founders
+### Cold email sending tools for founders
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -248,14 +233,14 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [lemlist](https://www.lemlist.com/) | Email and LinkedIn sequences, warm-up included | 14-day free trial; Email $55 a month billed yearly | Email plus LinkedIn |
 | [Apollo](https://www.apollo.io/) | Contact database with sequences built in | Free (Gmail sending); Basic $49 a user a month billed yearly | Finding leads and sending in one tool |
 | [Mailshake](https://mailshake.com/) | Simple sequences with A/B tests and warm-up | From $29 a user a month | Your first simple campaign |
-| [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | Tests your email on 100+ simulated buyers before you send | First test free; 5 credits $5, a test is 1 to 3 credits | Knowing the email works before you spend your list |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-cold-email-tools-for-founders-2026)
+Before you send to your list, [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows which first line simulated buyers would reply to. First test free.
 
+[Full list with sources](https://www.rightsuite.co/blog/best-cold-email-tools-for-founders-2026?utm_source=github&utm_medium=awesome-list)
 
 ## Ads
 
-### 13. Test ad creative before you spend
+### Test ad creative before you spend
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -267,30 +252,44 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | [Meta A/B test](https://www.facebook.com/business/help/1738164643098669) | Splits real Meta traffic between versions | Free tool; you pay the ad spend | Proving a winner with real clicks |
 | [Meta Ad Library](https://www.facebook.com/adlibrary) | Search ads running across Meta's apps | Free, no login | Seeing what rivals run |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-ad-creative-testing-tools-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-ad-creative-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
 
+## Launch and channels
 
-## What to charge
+### Where to launch your startup
 
-### 14. Test your SaaS price before launch
-
-| Tool | What it does | Price | Best for |
+| Place | What it does | Price | Best for |
 |---|---|---|---|
-| [Right Suite (RightPrice)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | 100+ simulated buyers react to your price and say why | First test free; 5 credits $5, a test is 1 to 3 credits | Pre-launch founders with no audience yet |
-| [Conjointly](https://conjointly.com/) | Van Westendorp, Gabor-Granger and conjoint surveys | Free Basic (20 responses on advanced methods); Professional $2,895 a year | A pricing survey with real respondents |
-| [Typeform](https://www.typeform.com/) | Forms you can build a Van Westendorp survey in | Free (10 responses a month); Basic $28 a month billed yearly | Surveying a list you already have |
-| [SurveyMonkey](https://www.surveymonkey.com/) | DIY surveys, with a panel sold separately | Free Basic; paid plans on its pricing page | A survey plus bought respondents |
-| [Stripe](https://stripe.com/) | Payments and pricing tables for your page | Per transaction, no monthly fee | Testing live prices on real buyers |
-| [PostHog](https://posthog.com/) | A/B tests and analytics | Free tier (1M flag requests a month), then pay as you go | Splitting live traffic between prices |
-| [ProfitWell Metrics](https://www.paddle.com/profitwell-metrics) | Subscription revenue and churn reports | Free | Watching what a price change does |
-| [SBI Growth](https://www.sbigrowth.com/price-intelligently) | Pricing consultants (formerly Price Intelligently) | Talk to an expert | Funded teams with real customers |
+| [Product Hunt](https://www.producthunt.com/) | One-day launch, live at 12:01 AM Pacific | Free | Founders, makers and tech fans |
+| [Hacker News (Show HN)](https://news.ycombinator.com/showhn.html) | Shows your work to developers | Free | Things developers can try right now |
+| [Reddit](https://www.reddit.com/) | Niche communities, each with its own rules | Free | Niche buyers who share a problem |
+| [BetaList](https://betalist.com/) | Features new startups to early adopters | Paid only; refund if not picked | Pre-launch sign-ups |
+| [Uneed](https://www.uneed.best/) | Daily launch list with upvotes | Free with a 50+ day wait; skip the line $39.99 | A cheap extra launch day |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | Weekly launch every Monday | Verified personal profile needed | Builders and developer tools |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-saas-pricing-research-tools-2026)
+Not sure which one your buyers use? [Right Suite (RightChannel)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) ranks 12+ channels for your audience on simulated buyers. First test free.
 
+[Full list with sources](https://www.rightsuite.co/blog/where-to-launch-your-startup-2026?utm_source=github&utm_medium=awesome-list)
 
-## The launch kit
+### Communities where B2B SaaS buyers hang out
 
-### 15. AI app builders for founders
+| Community | What it does | Price | Best for |
+|---|---|---|---|
+| [Exit Five](https://www.exitfive.com/) | Community for B2B marketers | Free newsletter; Pro $49 a month or $444 a year | Selling to marketing teams |
+| [Superpath](https://www.superpath.co/) | Community for content marketers | Free newsletter; Pro $50 a month | Selling to content teams |
+| [RevGenius](https://www.revgenius.com/) | Community for sales and revenue people | Free | Selling to sales teams |
+| [Pavilion](https://www.joinpavilion.com/) | Network for go-to-market leaders | Priced by seniority and location | Selling to senior revenue leaders |
+| [Lenny's Newsletter](https://www.lennysnewsletter.com/) | Paid newsletter with a 30,000+ member Slack | $200 to $400 a year | Selling to product teams |
+| [Indie Hackers](https://www.indiehackers.com/) | Founders sharing how they grew their businesses | Free | Selling to solo founders |
+| [Reddit](https://www.reddit.com/) | Niche communities for almost any job | Free | Narrow roles with a shared problem |
+
+Not sure where your buyer spends time? [Right Suite (RightChannel)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) ranks channels, communities included, on simulated buyers. First test free.
+
+[Full list with sources](https://www.rightsuite.co/blog/best-communities-for-b2b-saas-founders-2026?utm_source=github&utm_medium=awesome-list)
+
+## Build
+
+### AI app builders for founders
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -303,13 +302,14 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 Built it? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) tests who'll buy it, what to say and what to charge on 100+ simulated buyers. First test free.
 
-[Full list with sources](https://www.rightsuite.co/blog/best-ai-app-builders-for-founders-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-ai-app-builders-for-founders-2026?utm_source=github&utm_medium=awesome-list)
 
-### 16. Free analytics that show why visitors don't sign up
+## Analytics
+
+### Free analytics that show why visitors don't sign up
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
-| [Right Suite (RightMessaging)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | 100+ simulated buyers read your page and show where they lose interest | First test free; 5 credits $5, a test is 1 to 3 credits | Fixing the page before you have traffic |
 | [Microsoft Clarity](https://clarity.microsoft.com/) | Session recordings and heatmaps | Free, no traffic limits | Seeing where visitors get stuck |
 | [PostHog](https://posthog.com/) | Analytics, replays, flags and surveys | Free (1M events, 5K replays a month); then pay as you go | One tool for everything |
 | [Mixpanel](https://mixpanel.com/) | Funnels and product reports | Free (1M events, 10K replays a month) | Finding the leaky sign-up step |
@@ -318,9 +318,13 @@ Built it? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=
 | [Plausible](https://plausible.io/) | Simple, privacy-friendly traffic stats | 30-day free trial; from $9 a month | Clean traffic numbers |
 | [Google Analytics](https://marketingplatform.google.com/about/analytics/) | Traffic and marketing reports | Free | Knowing where visitors come from |
 
-[Full list with sources](https://www.rightsuite.co/blog/best-analytics-tools-for-early-stage-startups-2026)
+No traffic yet? Analytics needs visitors. [Right Suite (RightMessaging)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows where simulated buyers stop reading your page before you have any. First test free.
 
-### 17. Take payments for your SaaS
+[Full list with sources](https://www.rightsuite.co/blog/best-analytics-tools-for-early-stage-startups-2026?utm_source=github&utm_medium=awesome-list)
+
+## Payments
+
+### Take payments for your SaaS
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -334,12 +338,24 @@ Built it? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=
 
 Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) tests your price on 100+ simulated buyers. First test free.
 
-[Full list with sources](https://www.rightsuite.co/blog/best-payment-tools-for-saas-founders-2026)
+[Full list with sources](https://www.rightsuite.co/blog/best-payment-tools-for-saas-founders-2026?utm_source=github&utm_medium=awesome-list)
 
+## Run the go-to-market work with AI
 
-## What it all costs
+### AI playbooks and agents that do go-to-market work
 
-### 18. What a founder's go-to-market tool stack costs
+| Tool | What it does | Price | Best for |
+|---|---|---|---|
+| [Alfred by Wednesday](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=awesome-list) | Adds 100+ marketing, product, engineering and growth playbooks to Claude, ChatGPT, Cursor, Codex or Claude Code | Free to start; Pro $199 a month, $49 in the Christmas offer | Founders who want the steps run for them, not just a chat |
+| [marketingskills](https://github.com/coreyhaines31/marketingskills) | Open-source marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics | Free, MIT licence | Founders who code and want free skills to edit |
+| [Copy.ai](https://www.copy.ai/) | Go-to-market AI platform with chat and workflows | Chat $29 a month | Sales and marketing teams automating workflows |
+| [Jasper](https://www.jasper.ai/) | AI marketing content in your brand voice | Pro $69 a month ($59 billed yearly); 7-day free trial | Marketing teams writing at volume |
+
+Want simulated buyers inside the same chat? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) has an MCP server for Claude, ChatGPT and Cursor that runs its tests on your credits.
+
+## What it costs
+
+### What a founder's go-to-market tool stack costs
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
@@ -352,12 +368,36 @@ Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=git
 | [Contentsquare (Hotjar)](https://contentsquare.com/) | Heatmaps and recordings | Free plan; Growth $49 a month | Seeing what real visitors do |
 | [Wynter](https://wynter.com/) | B2B message tests with a verified panel | Pro $20,000 a year | B2B teams with a research budget |
 
-A lean stack of one tool per job runs about $331 a month at list prices. [Full list with sources](https://www.rightsuite.co/blog/what-a-founder-gtm-tool-stack-costs-2026)
+A lean stack of one tool per job runs about $331 a month at list prices. [Full list with sources](https://www.rightsuite.co/blog/what-a-founder-gtm-tool-stack-costs-2026?utm_source=github&utm_medium=awesome-list)
 
-## Contributing
+## FAQ
 
-Know a tool that belongs here? Open a pull request that adds one row to the right table. Link the tool's own pricing page. Rows need a real product with a public price or a free plan.
+### What are the best AI tools for founders in 2026?
+
+Pick one tool per job instead of a big stack. For pre-launch decisions (price, page, audience, positioning, channel, cold email, ads), Right Suite tests them on simulated buyers in minutes. To build, Lovable (no code) or Claude Code (code). For analytics, Microsoft Clarity and PostHog are free. For payments, Stripe or Paddle. The [Quick answer](#quick-answer) has the full set.
+
+### What tool can test my pricing before launch?
+
+[Right Suite (RightPrice)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows whether simulated buyers would pay your price, what they'd pay instead and why, with the first test free. For a survey with real respondents, Conjointly runs Van Westendorp and Gabor-Granger. For consumer products, Prelaunch.com measures intent with real reservation deposits. Once you have traffic, Stripe plus PostHog A/B tests prove a price on real buyers. See [Test your price before launch](#test-your-price-before-launch).
+
+### What are synthetic user research tools?
+
+They use AI personas modelled on an audience to answer the questions you'd ask in interviews or surveys. Right Suite, SimuCrowd, TestSynthia and Ask Rally suit founders on a small budget. Synthetic Users, Evidenza, Aaru and Qualtrics Edge suit research and enterprise teams. Treat the answers as a first read, then confirm with real people. See [Synthetic user research tools and AI personas](#synthetic-user-research-tools-and-ai-personas).
+
+### What AI tools do startups need before launch?
+
+Five jobs come first: know who buys (ICP), say why they'd pick you (positioning), test the page, test the price, and find the channel. Each has a table above. A lean stack of one tool per job runs about $331 a month at list prices, and most jobs have a free option.
+
+## How tools get on this list
+
+- It is a live product taking customers today.
+- It has a public price or a free plan.
+- Every price and claim comes from the tool's own site. The "Full list with sources" link under each table has the source for every row.
+- Each tool gets a fair "best for": the job it truly suits.
+- Prices are rechecked every month. Last update: December 2026.
+
+This list is maintained by [Wednesday](https://www.wednesday.is/?utm_source=github&utm_medium=awesome-list), which builds Right Suite and Alfred. They appear where they fit the job, next to the alternatives. Spot a wrong price or a missing tool? [Open an issue](https://github.com/wednesday-solutions/awesome-founder-ai-tools/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[CC0](LICENSE). Copy anything.
+[CC0](LICENSE). Copy anything, tables included.
