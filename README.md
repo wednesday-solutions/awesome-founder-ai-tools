@@ -235,6 +235,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [lemlist](https://www.lemlist.com/) | Email and LinkedIn sequences, warm-up included | 14-day free trial; Email $55 a month billed yearly | Email plus LinkedIn |
 | [Apollo](https://www.apollo.io/) | Contact database with sequences built in | Free (Gmail sending); Basic $49 a user a month billed yearly | Finding leads and sending in one tool |
 | [Mailshake](https://mailshake.com/) | Simple sequences with A/B tests and warm-up | From $29 a user a month | Your first simple campaign |
+| [LinkedCamp](https://www.linkedcamp.com/) | LinkedIn and email outreach with campaigns, sequences and a hosted MCP server | Paid plans from $79 a month; MCP access needs Pro or Agency | Founders running LinkedIn and email outreach |
 
 Before you send to your list, [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows which first line simulated buyers would reply to. First test free.
 
