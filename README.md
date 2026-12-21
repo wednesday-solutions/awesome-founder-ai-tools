@@ -107,6 +107,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Evidenza](https://www.evidenza.ai/) | Surveys of AI copies of B2B buyers | Get a proposal | Enterprise B2B marketing |
 | [Electric Twin](https://www.electrictwin.com/) | Synthetic audiences from your customer data | Licence fee | Insights teams with lots of data |
 | [Qualtrics Edge](https://www.qualtrics.com/edge/) | Synthetic survey panels inside Qualtrics | Credits via your account rep | Existing Qualtrics customers |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents, useful for sales and go-to-market workflows. | Freemium | - |
 
 [Full list with sources](https://www.rightsuite.co/blog/best-synthetic-customer-research-tools-2026?utm_source=github&utm_medium=awesome-list)
 
