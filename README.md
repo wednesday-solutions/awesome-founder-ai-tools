@@ -302,6 +302,7 @@ Not sure where your buyer spends time? [Right Suite (RightChannel)](https://www.
 | [Claude Code](https://claude.com/) | Agent that works in your codebase from the terminal | With Claude Pro, $20 a month | Founders who can code and want depth |
 | [v0](https://v0.app/) | Builds web front ends and deploys to Vercel | Free (7 messages a day); Plus $30 a user a month | Quick, clean web front ends |
 | [Greta](https://www.greta.sh/pricing) | Builds full-stack web apps with a database from a chat and deploys them, with a code editor and custom domains | Free (5 credits a day); Starter $20 a month; Pro $50 a month | Founders who can't code and want app, database and hosting together |
+| [Seele AI](https://www.seeles.ai/) | Turns game rules into playable web games and publishes them | Free plan with 360 Koins on sign-in | Indie studios testing game mechanics with players |
 
 Built it? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) tests who'll buy it, what to say and what to charge on 100+ simulated buyers. First test free.
 
