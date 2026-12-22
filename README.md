@@ -268,7 +268,7 @@ Before you send to your list, [Right Suite (RightEngagement)](https://www.rights
 | [BetaList](https://betalist.com/) | Features new startups to early adopters | Paid only; refund if not picked | Pre-launch sign-ups |
 | [Uneed](https://www.uneed.best/) | Daily launch list with upvotes | Free with a 50+ day wait; skip the line $39.99 | A cheap extra launch day |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | Weekly launch every Monday | Verified personal profile needed | Builders and developer tools |
-| [FinderLaunch](https://finderlaunch.com/) | Launch platform with upvotes, comments and a weekly leaderboard | Free with a 30+ day wait; any day for $4.99 | A free launch planned a month ahead |
+| [FinderLaunch](https://finderlaunch.com/) | Launch platform with upvotes, comments and a weekly leaderboard | Free with a 65+ day wait; any day for $4.99 | A free launch planned well ahead |
 
 Not sure which one your buyers use? [Right Suite (RightChannel)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) ranks 12+ channels for your audience on simulated buyers. First test free.
 
