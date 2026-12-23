@@ -354,6 +354,7 @@ Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=git
 | [Copy.ai](https://www.copy.ai/) | Go-to-market AI platform with chat and workflows | Chat $29 a month | Sales and marketing teams automating workflows |
 | [Jasper](https://www.jasper.ai/) | AI marketing content in your brand voice | Pro $69 a month ($59 billed yearly); 7-day free trial | Marketing teams writing at volume |
 | [SpokesX](https://www.spokesx.com/) | AI spokesperson and short-form marketing video workspace with reusable actors | Starter $49 a month ($35 billed yearly); 10 free tools at /tools | Founders shipping repeatable short-form marketing videos |
+| [MartLLM MCP](https://martllm.com/docs/mcp) | Hosted MCP server that reads a product page into JSON, then makes the ad stills and short video from it | Prepaid from $5, quoted per call; no free tier | Founders who need listing visuals without a shoot |
 
 Want simulated buyers inside the same chat? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) has an MCP server for Claude, ChatGPT and Cursor that runs its tests on your credits.
 
