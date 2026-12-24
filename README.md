@@ -337,6 +337,7 @@ No traffic yet? Analytics needs visitors. [Right Suite (RightMessaging)](https:/
 | [Polar](https://polar.sh/) | Merchant of record for developers | Free plan 5% + 50¢; Pro $20 a month at 3.8% + 40¢ | Lower fees as you grow |
 | [Dodo Payments](https://dodopayments.com/) | Merchant of record in 220+ countries and regions | 4% + 40¢ for US cards | Selling from outside the US |
 | [Gumroad](https://gumroad.com/) | Sells digital products, handles sales tax | 10% + 50¢ a sale | Simple one-off digital sales |
+| [Plandalf](https://plandalf.com/) | Adds a checkout to your own site, using your Stripe account | Free for your first $2k in sales, then from $25 a month, plus Stripe's fees | Adding order bumps, upsells and payment plans without code |
 | [Lemon Squeezy](https://www.lemonsqueezy.com/) | Merchant of record, closed to new sign-ups | Shuts down March 31, 2027 | Existing sellers only |
 
 Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) tests your price on 100+ simulated buyers. First test free.
