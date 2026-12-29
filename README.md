@@ -54,6 +54,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
   - [What a founder's go-to-market tool stack costs](#what-a-founders-go-to-market-tool-stack-costs)
 - [FAQ](#faq)
 - [How tools get on this list](#how-tools-get-on-this-list)
+- [AIAds.im](https://aiads.im) - AI video ads generator for founders creating product promo videos and launch demos with pay-as-you-go starter packs (no subscription).
 
 ## Validate the idea
 
