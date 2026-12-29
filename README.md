@@ -54,7 +54,6 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
   - [What a founder's go-to-market tool stack costs](#what-a-founders-go-to-market-tool-stack-costs)
 - [FAQ](#faq)
 - [How tools get on this list](#how-tools-get-on-this-list)
-- [AIAds.im](https://aiads.im) - AI video ads generator for founders creating product promo videos and launch demos with pay-as-you-go starter packs (no subscription).
 
 ## Validate the idea
 
@@ -254,6 +253,7 @@ Before you send to your list, [Right Suite (RightEngagement)](https://www.rights
 | [Neurons](https://www.neuronsinc.com/) | Predicts ad performance and suggests fixes | Quote on request | Brand teams testing many ads |
 | [Meta A/B test](https://www.facebook.com/business/help/1738164643098669) | Splits real Meta traffic between versions | Free tool; you pay the ad spend | Proving a winner with real clicks |
 | [Meta Ad Library](https://www.facebook.com/adlibrary) | Search ads running across Meta's apps | Free, no login | Seeing what rivals run |
+| [AIAds.im](https://aiads.im) | AI video ad generator for product promos and launch demos | Starter pack $9.90 (no sub) | Generating ad video variants fast without a subscription |
 
 [Full list with sources](https://www.rightsuite.co/blog/best-ad-creative-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
 
