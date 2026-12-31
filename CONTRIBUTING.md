@@ -24,6 +24,8 @@ A tool can be added when all of these are true:
 4. Write a fair "Best for": the job or buyer it truly suits.
 5. No tracking parameters or referral links on other companies' tools.
 6. In the pull request, paste the link to the page where you found the price.
+7. Star this repo, and write yes or no in the pull request. It helps other founders find the list.
+8. Fill in every line of the pull request checklist.
 
 One tool per pull request makes review fast.
 

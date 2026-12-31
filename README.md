@@ -399,6 +399,7 @@ Five jobs come first: know who buys (ICP), say why they'd pick you (positioning)
 - It has a public price or a free plan.
 - Every price and claim comes from the tool's own site. The "Full list with sources" link under each table has the source for every row.
 - Each tool gets a fair "best for": the job it truly suits.
+- Every pull request follows the [contributing checklist](CONTRIBUTING.md#how-to-add-a-row), including whether you starred the repo (yes or no).
 - Prices are rechecked every month. Last update: December 2026.
 
 This list is maintained by [Wednesday](https://www.wednesday.is/?utm_source=github&utm_medium=awesome-list), which builds Right Suite and Alfred. They appear where they fit the job, next to the alternatives. Spot a wrong price or a missing tool? [Open an issue](https://github.com/wednesday-solutions/awesome-founder-ai-tools/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md).
