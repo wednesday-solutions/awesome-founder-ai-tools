@@ -235,6 +235,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [lemlist](https://www.lemlist.com/) | Email and LinkedIn sequences, warm-up included | 14-day free trial; Email $55 a month billed yearly | Email plus LinkedIn |
 | [Apollo](https://www.apollo.io/) | Contact database with sequences built in | Free (Gmail sending); Basic $49 a user a month billed yearly | Finding leads and sending in one tool |
 | [Mailshake](https://mailshake.com/) | Simple sequences with A/B tests and warm-up | From $29 a user a month | Your first simple campaign |
+| [FirstSales](https://firstsales.io/) | AI researches each lead and writes and sends personal cold emails | $1 for a 3-day trial; Starter $29 a month ($23 billed yearly) | Founders who want outbound done without writing each email |
 
 Before you send to your list, [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows which first line simulated buyers would reply to. First test free.
 
