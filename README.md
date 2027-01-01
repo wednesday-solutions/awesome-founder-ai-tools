@@ -1,15 +1,15 @@
-# Awesome AI Tools for Founders (2026)
+# Awesome AI Tools for Founders (2027)
 
-The best AI tools for founders and startups in 2026, sorted by the job you need done before launch: test your price, fix your landing page, find your ICP, write cold email, test ads, build the product and take payments. Each table says what a tool does, what it costs and who it suits, with prices taken from each tool's own site.
+The best AI tools for founders and startups in 2027, sorted by the job you need done before launch: test your price, fix your landing page, find your ICP, write cold email, test ads, build the product and take payments. Each table says what a tool does, what it costs and who it suits, with prices taken from each tool's own site.
 
 ## Quick answer
 
-The best AI tools for founders in 2026, one per job:
+The best AI tools for founders in 2027, one per job:
 
-- **Test your price, pitch and audience before launch:** [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) runs your offer past 100+ simulated buyers and says whether they'd pay and what to change. First test free, credit packs $5 to $15.
+- **Test your price, pitch and audience before launch:** [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) runs your offer past 100+ simulated buyers and says whether they'd pay and what to change. First test free, credit packs $5 to $30.
 - **Synthetic user research for product teams:** Synthetic Users runs AI interviews and concept tests, from $12,500 a year.
 - **Message tests with real B2B buyers:** Wynter, tests from $899.
-- **Build the product without code:** Lovable, Pro $25 a month. If you code, Claude Code with Claude Pro, $20 a month.
+- **Build the product without code:** Lovable, Pro from $5 a month. If you code, Claude Code with Claude Pro, $20 a month.
 - **See why visitors don't sign up:** Microsoft Clarity (free) or PostHog (free up to 1M events a month).
 - **Send cold email at volume:** Smartlead (Base $39 a month) or Instantly (Growth $47 a month).
 - **Take payments:** Stripe for the lowest fee, Paddle if you want tax handled for you.
@@ -97,11 +97,11 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | 100+ simulated buyers test your price, page, audience, positioning, channel, email or ad | First test free; 5 credits $5, a test is 1 to 3 credits | Founders with a go-to-market call to make |
 | [SimuCrowd](https://simucrowd.com/) | Simulated crowds react to ads, offers, products and prices | Free (2 credits); Creator ₹499 a month | Teams selling in India |
 | [TestSynthia](https://www.testsynthia.com/) | Simulated audiences react to price, positioning, copy and ads | Simulations from $2.99 | A cheap one-off simulation |
-| [Ask Rally](https://askrally.com/) | An AI focus group you can question | Ask plan $20 a month | Quick gut checks on wording |
+| [Ask Rally](https://askrally.com/) | An AI focus group you can question | Free trial (5 messages a day); Ask plan $20 a month | Quick gut checks on wording |
 | [Delve AI](https://www.delve.ai/) | Personas and digital twins from your data | Free tier; Research Essential $317 a month | Brands with web traffic already |
 | [Synthetic Users](https://www.syntheticusers.com/) | AI interviews and concept tests | From $12,500 a year | Product and research teams |
 | [Viewpoints.ai](https://www.viewpoints.ai/) | AI jury simulation, plus concept and message tests | Book a demo | Litigation and claims teams |
-| [Aaru](https://www.aaru.com/) | Simulated populations for big decisions | Price on request | Enterprise strategy |
+| [Aaru](https://aaru.com/) | Simulated populations for big decisions | Price on request | Enterprise strategy |
 | [Simile](https://www.simile.com/) | Simulations of how customers respond to change | Not shown | Large enterprises |
 | [Artificial Societies](https://societies.ai/) | Networks of AI personas for high-stakes calls | Book a demo | Comms and crisis teams |
 | [Evidenza](https://www.evidenza.ai/) | Surveys of AI copies of B2B buyers | Get a proposal | Enterprise B2B marketing |
@@ -117,10 +117,10 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | Seven tests on 100+ simulated buyers: price, page, audience, positioning, channel, cold email, ads | First test free; 5 credits $5, a test is 1 to 3 credits | Founders testing a whole launch |
 | [SimuCrowd](https://simucrowd.com/) | Simulated crowds react to prices, pages, ads and audiences | Free (2 credits); Creator ₹499 a month | Teams selling in India |
 | [TestSynthia](https://www.testsynthia.com/) | Simulated audiences react to price, positioning, copy, ads and email | Simulations from $2.99 | A cheap one-off simulation |
-| [Ask Rally](https://askrally.com/) | An AI focus group answers and votes | Ask plan $20 a month | Open questions on wording or price |
+| [Ask Rally](https://askrally.com/) | An AI focus group answers and votes | Free trial (5 messages a day); Ask plan $20 a month | Open questions on wording or price |
 | [Delve AI](https://www.delve.ai/) | Personas and synthetic users from your data | Free tier; Research Essential $317 a month | Brands with traffic to build personas from |
 | [Evidenza](https://www.evidenza.ai/) | AI copies of B2B buyers rate price, positioning and ads | Get a proposal | Enterprise B2B teams |
-| [Aaru](https://www.aaru.com/) | Simulated populations test pricing, messages and segments | Price on request | Large companies with one big call |
+| [Aaru](https://aaru.com/) | Simulated populations test pricing, messages and segments | Price on request | Large companies with one big call |
 | [Simile](https://www.simile.com/) | Simulations of how customers react to pricing, campaigns and segments | Not shown | Large enterprises |
 
 [Full list with sources](https://www.rightsuite.co/blog/tools-test-price-landing-page-audience-simulated-buyers?utm_source=github&utm_medium=awesome-list)
@@ -138,7 +138,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Respondent](https://www.respondent.io/) | Recruits people for interviews | $40 B2C, $80 B2B per completed session | Validating your ICP in calls |
 | [Apollo](https://www.apollo.io/) | B2B contact database and outreach | Free (75 credits a month); Basic $49 a seat a month billed yearly | Finding people who fit your ICP |
 | [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) | Search and filter LinkedIn for buyers | Core $119.99 a month | Finding decision makers on LinkedIn |
-| [Clay](https://www.clay.com/) | Builds and enriches account lists | Free (100 data credits a month); Launch from $167 a month billed yearly | Scoring accounts against your ICP |
+| [Clay](https://www.clay.com/) | Builds and enriches account lists | Free (100 data credits a month); Flex $50 a month | Scoring accounts against your ICP |
 | [FundedThisWeek](https://fundedthisweek.com/) | Daily SEC Form D feed of newly funded startups with domains and open roles | Free JSON/CSV previews and email-unlocked CSV; $19 archive or $49/mo Pro | B2B founders targeting newly funded startups |
 | [Lead Scorer MCP](https://lead-scorer.com/mcp-server) | Scores accounts in your CRM against product-specific fit criteria through an AI assistant | [Free CRM and MCP access; Pro €99/month](https://lead-scorer.com/#pricing) | Applying the same qualification rubric to founder-led sales lists |
 
@@ -154,7 +154,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Wynter](https://www.wynter.com/) | Verified B2B buyers react to your messaging and value props | Tests from $899 | B2B positioning proof from real buyers |
 | [PickFu](https://www.pickfu.com/) | Real people pick between two versions and say why | One free 5-person poll a month; from $1 per response | Picking between two one-liners |
 | [Lyssna](https://www.lyssna.com/) | Preference tests with real people | Free (15 self-recruited responses); Growth $166 a month billed yearly | Comparing two value props |
-| [Ask Rally](https://askrally.com/) | An AI focus group answers and votes | Ask plan $20 a month | Open questions on your one-liner |
+| [Ask Rally](https://askrally.com/) | An AI focus group answers and votes | Free trial (5 messages a day); Ask plan $20 a month | Open questions on your one-liner |
 | [Similarweb](https://www.similarweb.com/) | Traffic and audience data on rival sites | $125 a month billed yearly | Sizing up rivals |
 | [Crayon](https://www.crayon.co/) | Tracks what competitors change | Request an estimate | Teams watching many rivals |
 | [Klue](https://klue.com/) | Win-loss and competitive intel from your deals | Get a demo | Sales teams with deals to learn from |
@@ -220,8 +220,8 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) | 100+ simulated buyers read your email or DM and show who'd reply | First test free; 5 credits $5, a test is 1 to 3 credits | Knowing buyers will reply before you send |
 | [Lavender](https://www.lavender.ai/) | Scores your email as you write in Gmail or Outlook | Free (5 emails a month); from $27 a month billed yearly | Coaching while you write |
 | [Mail-tester](https://www.mail-tester.com/) | Spam score for one email | Occasional tests free, no account; 10 tests $5 | A quick spam check |
-| [GlockApps](https://glockapps.com/) | Spam tests, inbox placement and DMARC reports | Free (2 spam tests); Essential $59 a month | Ongoing inbox checks |
-| [MailReach](https://www.mailreach.co/) | Inbox warm-up and spam tests | Free spam test; warm-up $19.5 a mailbox a month | Warming up a new inbox |
+| [GlockApps](https://glockapps.com/) | Spam tests, inbox placement and DMARC reports | Free (2 spam tests); Essential $59 a month billed yearly | Ongoing inbox checks |
+| [MailReach](https://www.mailreach.co/) | Inbox warm-up and spam tests | Free spam test; warm-up $25 a mailbox a month ($19.5 each from 6) | Warming up a new inbox |
 | [Hemingway Editor](https://hemingwayapp.com/) | Flags long, hard sentences | Free web editor; Plus has a 2-week free trial | Short, clear emails |
 
 [Full list with sources](https://www.rightsuite.co/blog/best-cold-email-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
@@ -234,7 +234,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Instantly](https://instantly.ai/) | Sends at volume with unlimited warm-up | Growth $47 a month ($37.60 billed yearly) | Many inboxes, one dashboard |
 | [lemlist](https://www.lemlist.com/) | Email and LinkedIn sequences, warm-up included | 14-day free trial; Email $55 a month billed yearly | Email plus LinkedIn |
 | [Apollo](https://www.apollo.io/) | Contact database with sequences built in | Free (Gmail sending); Basic $49 a user a month billed yearly | Finding leads and sending in one tool |
-| [Mailshake](https://mailshake.com/) | Simple sequences with A/B tests and warm-up | From $29 a user a month | Your first simple campaign |
+| [Mailshake](https://mailshake.com/) | Simple sequences with A/B tests and warm-up | From $29 a month for one sending address, unlimited users | Your first simple campaign |
 | [FirstSales](https://firstsales.io/) | AI researches each lead and writes and sends personal cold emails | $1 for a 3-day trial; Starter $29 a month ($23 billed yearly) | Founders who want outbound done without writing each email |
 
 Before you send to your list, [Right Suite (RightEngagement)](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) shows which first line simulated buyers would reply to. First test free.
@@ -296,7 +296,7 @@ Not sure where your buyer spends time? [Right Suite (RightChannel)](https://www.
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
-| [Lovable](https://lovable.dev/) | Builds a full web app from a chat | Free (5 credits a day, up to 30 a month); Pro $25 a month | Founders who can't code |
+| [Lovable](https://lovable.dev/) | Builds a full web app from a chat | Free (5 credits a day, up to 30 a month); Pro from $5 a month (20 credits), $25 for 100 | Founders who can't code |
 | [Bolt](https://bolt.new/) | Builds and hosts web apps from a chat | Free (1M tokens a month); Pro $25 a month | Fast prototypes you can host |
 | [Replit](https://replit.com/) | Builds, runs and hosts apps with a database | 3-day free trial of Core; Core $20 a month | App, database and hosting in one place |
 | [Grok Build](https://grok.com/product/build) (formerly Cursor) | Coding agents that write code and open pull requests | Free tier; Plus $8 a month; Premium $30 | Founders who can code |
@@ -350,10 +350,10 @@ Not sure what to charge? [Right Suite](https://www.rightsuite.co/?utm_source=git
 
 | Tool | What it does | Price | Best for |
 |---|---|---|---|
-| [Alfred by Wednesday](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=awesome-list) | Adds 100+ marketing, product, engineering and growth playbooks to Claude, ChatGPT, Cursor, Codex or Claude Code | Free to start; Pro $19 lifetime | Founders who want the steps run for them, not just a chat |
+| [Alfred by Wednesday](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=awesome-list) | Adds 200+ marketing, product, engineering and growth playbooks to Claude, ChatGPT, Cursor, Codex or Claude Code | Free to start; Pro $19 lifetime | Founders who want the steps run for them, not just a chat |
 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | Open-source marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics | Free, MIT licence | Founders who code and want free skills to edit |
 | [Copy.ai](https://www.copy.ai/) | Go-to-market AI platform with chat and workflows | Chat $29 a month | Sales and marketing teams automating workflows |
-| [Jasper](https://www.jasper.ai/) | AI marketing content in your brand voice | Pro $69 a month ($59 billed yearly); 7-day free trial | Marketing teams writing at volume |
+| [Jasper](https://www.jasper.ai/) | AI marketing content in your brand voice | Pro $69 a month ($59 billed yearly); free trial | Marketing teams writing at volume |
 | [SpokesX](https://www.spokesx.com/) | AI spokesperson and short-form marketing video workspace with reusable actors | Starter $49 a month ($35 billed yearly); 10 free tools at /tools | Founders shipping repeatable short-form marketing videos |
 
 Want simulated buyers inside the same chat? [Right Suite](https://www.rightsuite.co/?utm_source=github&utm_medium=awesome-list) has an MCP server for Claude, ChatGPT and Cursor that runs its tests on your credits.
@@ -377,7 +377,7 @@ A lean stack of one tool per job runs about $331 a month at list prices. [Full l
 
 ## FAQ
 
-### What are the best AI tools for founders in 2026?
+### What are the best AI tools for founders in 2027?
 
 Pick one tool per job instead of a big stack. For pre-launch decisions (price, page, audience, positioning, channel, cold email, ads), Right Suite tests them on simulated buyers in minutes. To build, Lovable (no code) or Claude Code (code). For analytics, Microsoft Clarity and PostHog are free. For payments, Stripe or Paddle. The [Quick answer](#quick-answer) has the full set.
 
@@ -400,7 +400,7 @@ Five jobs come first: know who buys (ICP), say why they'd pick you (positioning)
 - Every price and claim comes from the tool's own site. The "Full list with sources" link under each table has the source for every row.
 - Each tool gets a fair "best for": the job it truly suits.
 - Every pull request follows the [contributing checklist](CONTRIBUTING.md#how-to-add-a-row), including whether you starred the repo (yes or no).
-- Prices are rechecked every month. Last update: December 2026.
+- Prices are rechecked every month. Last update: January 2027.
 
 This list is maintained by [Wednesday](https://www.wednesday.is/?utm_source=github&utm_medium=awesome-list), which builds Right Suite and Alfred. They appear where they fit the job, next to the alternatives. Spot a wrong price or a missing tool? [Open an issue](https://github.com/wednesday-solutions/awesome-founder-ai-tools/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
