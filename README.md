@@ -157,6 +157,7 @@ Simulated buyers give a fast first read, not a final answer. Use them to pick wh
 | [Ask Rally](https://askrally.com/) | An AI focus group answers and votes | Free trial (5 messages a day); Ask plan $20 a month | Open questions on your one-liner |
 | [Similarweb](https://www.similarweb.com/) | Traffic and audience data on rival sites | $125 a month billed yearly | Sizing up rivals |
 | [Crayon](https://www.crayon.co/) | Tracks what competitors change | Request an estimate | Teams watching many rivals |
+| [Altworthy MCP](https://altworthy.com/agents) | Finds alternatives to Big Tech apps and compares owners, prices and licenses | Free for 1,000 product results per person or address daily | Founders checking which competitors share an owner |
 | [Klue](https://klue.com/) | Win-loss and competitive intel from your deals | Get a demo | Sales teams with deals to learn from |
 
 [Full list with sources](https://www.rightsuite.co/blog/best-positioning-testing-tools-2026?utm_source=github&utm_medium=awesome-list)
